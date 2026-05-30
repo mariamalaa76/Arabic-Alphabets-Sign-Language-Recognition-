@@ -27,7 +27,7 @@ The system achieves state-of-the-art accuracy and speed:
 | Task | Model | Accuracy | Inference Speed |
 | :--- | :--- | :--- | :--- |
 | **Alphabetical** | MLP | 95.72% | ~837 FPS |
-| **Numerical** | MLP | 88.7% | ~1411 FPS |
+| **Numerical** | MLP | 92.7% | ~1411 FPS |
 
 ## 👨‍💻 My Contribution
 As the developer of the **Recognition Module**, I was responsible for:
